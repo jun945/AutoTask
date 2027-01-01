@@ -1,7 +1,15 @@
 
-# AutoTask
+# AutoTask（自动任务）
 
-一款支持[Shizuku](https://github.com/RikkaApps/Shizuku)和辅助功能的**自动任务**工具，[点击下载体验最新版](https://fir.xcxwo.com/tasker)。
+一款支持[Shizuku](https://github.com/RikkaApps/Shizuku)和辅助功能的**自动任务**工具。
+
+> **安装包下载（v1.4.7r56 官方原版归档）**
+>
+> - **GitHub Releases**：前往 [**Releases**](https://github.com/jun945/AutoTask/releases) 直接下载 `AutoTask-v1.4.7r56.apk`
+> - **仓库直链**：[`release/AutoTask-v1.4.7r56.apk`](https://github.com/jun945/AutoTask/raw/master/release/AutoTask-v1.4.7r56.apk)（SHA-256 见 [`release/SHA256SUMS.txt`](release/SHA256SUMS.txt)）
+> - **版本与安装说明**：详见 [`VERSION.md`](VERSION.md)（含包校验、官方签名信息与 Android 13/14 受限设置排障）
+>
+> 原仓库 [xjunz/AutoTask](https://github.com/xjunz/AutoTask) 源码停留在 `v1.1.3r04` 且原下载链接（`fir.xcxwo.com/tasker`）已失效，本 Fork 补充归档官方原签 `v1.4.7r56` 安装包。
 
 ## 简介
 
